@@ -24,9 +24,9 @@ You only need one key. Models without a key cannot be selected.
 ## Installation
 
 1. Download or clone this repository.
-2. In the `arxiv-extension` folder, copy `.env.example` to `.env`.
+2. In the downloaded folder, copy `.env.example` to `.env`.
 3. Paste at least one API key from the table above into `.env`.
-4. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and select the `arxiv-extension` folder.
+4. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and select the downloaded folder.
 5. Open a paper at `https://arxiv.org/html/...`.
 
 ## Usage
@@ -76,7 +76,7 @@ The glossary and remembered translations stay in your browser. You can delete bo
 
 ## Tests
 
-Requires Node.js 20 or later. From the repository root:
+Requires Node.js 20 or later:
 
 ```
 node --test tests/arxiv.test.js
